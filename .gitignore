@@ -1,0 +1,22 @@
+# MOSEK installation
+mosek/
+
+# MATLAB / Simulink generated files
+slprj/
+*.slxc
+*.asv
+codegen/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log

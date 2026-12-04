@@ -1,0 +1,3 @@
+To run the simulation panel window.
+
+QT_QPA_PLATFORM=xcb GSETTINGS_BACKEND=memory QT_QPA_PLATFORMTHEME=generic python3 pump_pipeline_dashboard_live.py
